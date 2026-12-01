@@ -15,7 +15,7 @@ MiniPy es un lenguaje pequeño con sintaxis tipo Python (bloques por sangría, s
 | Teran Ramirez Leonardo Alonso | 2223330200 |
 | Rocha Coronado Carlos Julian | |
 | Rosales Pereles Denisse Ariadna | |
-| Reyes Alejo Emiliano | |
+| Reyes Alejo Emiliano | 2193226034|
 
 ## Descripción del Lenguaje
 MiniPy maneja enteros, flotantes y cadenas; variables; operadores aritméticos, relacionales, lógicos y de asignación compuesta; `if / elif / else`, `while`, funciones con `def` / `return`, listas con `[ ]` y `print`. Los bloques se marcan con `:` y una sangría de **4 espacios**; los comentarios empiezan con `#`.
